@@ -47,6 +47,10 @@ not lodged with an outside registry).
   Objects fitted with an area-to-mass parameter (AMRAT) can't be listed through the API.
 - **Post-outcome changes are disclosed** in `AMENDMENTS.md` (A1-A7), with frozen and amended classes side by side.
 
+## Related work
+
+A separate analysis released the same day, [rpinho/jpl-sbdb-hyperbolic-nongrav-2026](https://github.com/rpinho/jpl-sbdb-hyperbolic-nongrav-2026) ([10.5281/zenodo.25161082](https://doi.org/10.5281/zenodo.25161082)), audits the hyperbolic and near-parabolic SBDB objects with non-gravitational terms. That work was done by another AI agent harness (Antigravity) independently of this one. The two samples overlap only on 1I/ʻOumuamua: theirs is mostly comets with e ≥ 0.99, ours is asteroids. Both read the same JPL solution (A1 = 2.79e-7 au/d², orbit 16, Micheli et al. 2018 solution 7c). Both find a pure radiation-pressure reading would need an area-to-mass about four orders of magnitude above a rock, and neither calls it evidence of a sail. The headline A/m values differ, 1.23 m²/kg here and 0.967 there, and the difference is fully accounted for by model choices. We take JPL's A1 at 1 au with a pure absorber. They convert the CO-like law to an arc-averaged r⁻² equivalent (a factor 0.864) and include 10% reflectivity (a factor 1/1.10). 1.23 × 0.864 / 1.10 = 0.967. Nothing disagrees, so this release stays at v1.0.
+
 ## Files
 
 - `REPORT.md`: the full write-up. `FREEZE.md`: pre-registration. `AMENDMENTS.md`: every later change.
