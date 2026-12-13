@@ -1,0 +1,11 @@
+Copyright (c) 2026 Ricardo Pinho
+
+The original code, text and derived tables in this repository are licensed under the Creative Commons Attribution 4.0
+International License (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+Cached third-party responses in data/raw/ (JPL SBDB and Horizons API output, Minor Planet Center observations) are
+included unchanged so the results can be reproduced offline. They remain under their providers' own terms and are not
+relicensed here. Bill Gray's Project Pluto pseudo-MPEC pages are not redistributed: only the orbital elements extracted
+from them are, in data/derived/pluto_elements.csv, with the page id
+(https://www.projectpluto.com/pluto/mpecs/<id>). SETI_COMMONS_PROBLEM.md is SETI Commons project text
+(CC BY 4.0).

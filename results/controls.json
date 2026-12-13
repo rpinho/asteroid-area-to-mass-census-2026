@@ -1,0 +1,297 @@
+{
+ "C1": [
+  {
+   "obj": "2009 BD",
+   "ref": "Micheli, Tholen & Elliott 2012, New Astron. 17, 446",
+   "D": null,
+   "H": 28.43,
+   "p": 0.12,
+   "AM_pub": 0.000297,
+   "rho": 640.0,
+   "lo": 568.96,
+   "hi": 711.04,
+   "note": "interval from the 11% A/M uncertainty only (no density interval printed)",
+   "D_used": 7.905591287416455,
+   "A1_sbdb": 5.604736985528152e-11,
+   "sA1_sbdb": 8.508e-12,
+   "H_sbdb": 28.1,
+   "AM_absorber": 0.00024739864201158633,
+   "rho_absorber": 766.936822334886,
+   "rho_absorber_lo": 665.8592745018707,
+   "rho_absorber_hi": 904.1935530044088,
+   "rho_lambert": 782.9954568121489,
+   "rho_from_published_AM": 638.8522840213201,
+   "pass_absorber": false,
+   "pass_lambert": false
+  },
+  {
+   "obj": "2009 BD",
+   "ref": "Mommert et al. 2014, ApJ 786, 148 (low-Gamma)",
+   "D": 2.9,
+   "p": 0.85,
+   "AM_pub": 0.00018,
+   "rho": 2900.0,
+   "lo": 2400.0,
+   "hi": 3400.0,
+   "note": "",
+   "D_used": 2.9,
+   "A1_sbdb": 5.604736985528152e-11,
+   "sA1_sbdb": 8.508e-12,
+   "H_sbdb": 28.1,
+   "AM_absorber": 0.00024739864201158633,
+   "rho_absorber": 2090.7203657412197,
+   "rho_absorber_lo": 1815.1763031542869,
+   "rho_absorber_hi": 2464.8912671619946,
+   "rho_lambert": 2400.8067182974432,
+   "rho_from_published_AM": 2873.5632183908046,
+   "pass_absorber": false,
+   "pass_lambert": true
+  },
+  {
+   "obj": "2009 BD",
+   "ref": "Mommert et al. 2014, ApJ 786, 148 (high-Gamma)",
+   "D": 4.0,
+   "p": 0.45,
+   "AM_pub": 0.00022,
+   "rho": 1700.0,
+   "lo": 1300.0,
+   "hi": 2400.0,
+   "note": "",
+   "D_used": 4.0,
+   "A1_sbdb": 5.604736985528152e-11,
+   "sA1_sbdb": 8.508e-12,
+   "H_sbdb": 28.1,
+   "AM_absorber": 0.00024739864201158633,
+   "rho_absorber": 1515.7722651623842,
+   "rho_absorber_lo": 1316.0028197868578,
+   "rho_absorber_hi": 1787.046168692446,
+   "rho_lambert": 1634.7907034229347,
+   "rho_from_published_AM": 1704.5454545454545,
+   "pass_absorber": true,
+   "pass_lambert": true
+  },
+  {
+   "obj": "2011 MD",
+   "ref": "Micheli, Tholen & Elliott 2014, ApJL 788, L1",
+   "D": null,
+   "H": 28.0,
+   "p": 0.12,
+   "AM_pub": 0.00032,
+   "rho": 640.0,
+   "lo": 310.0,
+   "hi": 970.0,
+   "note": "68% range as printed",
+   "D_used": 9.636833552711712,
+   "A1_sbdb": 7.429319374830619e-11,
+   "sA1_sbdb": 2.481e-11,
+   "H_sbdb": 27.98,
+   "AM_absorber": 0.00032793751591721866,
+   "rho_absorber": 474.64159911658675,
+   "rho_absorber_lo": 355.81739548910497,
+   "rho_absorber_hi": 712.6185198056562,
+   "rho_lambert": 484.5799613466226,
+   "rho_from_published_AM": 486.41495926646803,
+   "pass_absorber": true,
+   "pass_lambert": true
+  },
+  {
+   "obj": "2011 MD",
+   "ref": "Mommert et al. 2014, ApJL 789, L22",
+   "D": 6.0,
+   "p": 0.3,
+   "AM_pub": null,
+   "rho": 1100.0,
+   "lo": 600.0,
+   "hi": 1800.0,
+   "note": "",
+   "D_used": 6.0,
+   "A1_sbdb": 7.429319374830619e-11,
+   "sA1_sbdb": 2.481e-11,
+   "H_sbdb": 27.98,
+   "AM_absorber": 0.00032793751591721866,
+   "rho_absorber": 762.3403479799107,
+   "rho_absorber_lo": 571.4921692479832,
+   "rho_absorber_hi": 1144.564343657817,
+   "rho_lambert": 802.2463240621659,
+   "rho_from_published_AM": null,
+   "pass_absorber": true,
+   "pass_lambert": true
+  }
+ ],
+ "C2": [
+  {
+   "obj": "2020 SO (Surveyor 2 Centaur, 1966-084B)",
+   "page": "66084b.htm",
+   "A1": 2.87e-09,
+   "sA1": 9.29e-12,
+   "H": 28.5,
+   "scored": true,
+   "A1_equiv": 2.87e-09,
+   "AM": 0.012668464272393399,
+   "rho_by_albedo": {
+    "0.03": 7.73397803845017,
+    "0.15": 17.29370063046506,
+    "0.5": 31.57383312682342
+   },
+   "flagged": true
+  },
+  {
+   "obj": "J002E3 (Apollo 12 S-IVB)",
+   "page": "j002e3.htm",
+   "AMR": 0.0084247,
+   "sAMR": null,
+   "H": 26.4,
+   "scored": true,
+   "A1_equiv": 1.9085315379999998e-09,
+   "AM": 0.008424447248044954,
+   "rho_by_albedo": {
+    "0.03": 4.4216614812771295,
+    "0.15": 9.887135645628076,
+    "0.5": 18.051357407413004
+   },
+   "flagged": true
+  },
+  {
+   "obj": "2018 AV2 (ZA9872D, space junk)",
+   "page": "2018av2.htm",
+   "AMR": 0.014483,
+   "sAMR": 0.000901,
+   "H": 28.9,
+   "scored": true,
+   "A1_equiv": 3.2809788199999997e-09,
+   "AM": 0.014482565491167056,
+   "rho_by_albedo": {
+    "0.03": 8.133573665018657,
+    "0.15": 18.18722361498382,
+    "0.5": 33.20517544105764
+   },
+   "flagged": true
+  },
+  {
+   "obj": "2010 KQ (RK252A5, probable rocket stage)",
+   "page": "rk.htm",
+   "AMR": 0.0076973,
+   "sAMR": null,
+   "H": 29.1,
+   "scored": true,
+   "A1_equiv": 1.7437463419999998e-09,
+   "AM": 0.0076970690709908295,
+   "rho_by_albedo": {
+    "0.03": 16.780369577772085,
+    "0.15": 37.52204706346782,
+    "0.5": 68.50557193477269
+   },
+   "flagged": true
+  },
+  {
+   "obj": "Tesla roadster + Falcon Heavy stage (2018-017A)",
+   "page": "18017a.htm",
+   "AMR": 0.01287,
+   "sAMR": 0.000429,
+   "H": 25.4,
+   "scored": true,
+   "A1_equiv": 2.9155697999999996e-09,
+   "AM": 0.012869613883264517,
+   "rho_by_albedo": {
+    "0.03": 1.8262548746408025,
+    "0.15": 4.083630043937191,
+    "0.5": 7.45565430523404
+   },
+   "flagged": true
+  },
+  {
+   "obj": "EMM Hope booster (2020-047B)",
+   "page": "20047b.htm",
+   "AMR": 0.044919,
+   "sAMR": 0.00305,
+   "H": 26.2,
+   "scored": true,
+   "A1_equiv": 1.017595026e-08,
+   "AM": 0.04491765237158966,
+   "rho_by_albedo": {
+    "0.03": 0.7563274376024728,
+    "0.15": 1.6911995637273596,
+    "0.5": 3.0876938343212355
+   },
+   "flagged": true
+  },
+  {
+   "obj": "6R10DB9 (probable rock, not scored)",
+   "page": "6r1.htm",
+   "AMR": 0.0010917,
+   "sAMR": null,
+   "H": 29.6,
+   "scored": false,
+   "A1_equiv": 2.47313718e-10,
+   "AM": 0.0010916672475804099,
+   "rho_by_albedo": {
+    "0.03": 148.94866832543335,
+    "0.15": 333.05934753373873,
+    "0.5": 608.080392107271
+   },
+   "flagged": false
+  }
+ ],
+ "C2b_post_hoc": [
+  {
+   "obj": "1966-084B = 2020 SO (Surveyor 2 Centaur), JPL fit",
+   "hid": "-54054450",
+   "A1": 3.5566674695484e-09,
+   "H": 28.444,
+   "AM": 0.015699482497128135,
+   "rho_by_albedo": {
+    "0.03": 6.081932117106748,
+    "0.15": 13.599613648389901,
+    "0.5": 24.829383895260932
+   },
+   "flagged": true
+  },
+  {
+   "obj": "2023 NM (identified man-made debris), JPL fit",
+   "hid": "-999789",
+   "A1": 2.696495571333e-09,
+   "H": 30.012,
+   "AM": 0.011902598538710502,
+   "rho_by_albedo": {
+    "0.03": 16.51524877066636,
+    "0.15": 36.92921891652981,
+    "0.5": 67.42322077209957
+   },
+   "flagged": true
+  },
+  {
+   "obj": "SpaceX Roadster (2018-017A), JPL fit",
+   "hid": "-143205",
+   "A1": 2.969858760763e-09,
+   "H": 25.281,
+   "AM": 0.013109250733373032,
+   "rho_by_albedo": {
+    "0.03": 1.6972625764780909,
+    "0.15": 3.7951944966714466,
+    "0.5": 6.929045453154721
+   },
+   "flagged": true
+  },
+  {
+   "obj": "Luna-25 stage, JPL fit",
+   "hid": "-9901492",
+   "A1": 1.63315649422452e-09,
+   "H": 28.707,
+   "AM": 0.0072089145290280795,
+   "rho_by_albedo": {
+    "0.03": 14.950545155862297,
+    "0.15": 33.43043526918829,
+    "0.5": 61.035345013835716
+   },
+   "flagged": true
+  }
+ ],
+ "C1_pass_per_object": {
+  "2009 BD": true,
+  "2011 MD": true
+ },
+ "C1_pass": true,
+ "C2_n_flagged": 6,
+ "C2_n_scored": 6,
+ "C2_pass": true
+}

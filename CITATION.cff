@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this, please cite it as below."
+title: "Area-to-mass census of JPL SBDB asteroids with fitted non-gravitational terms (SETI Commons sol-sbdb-nongrav-area-to-mass-census)"
+authors:
+  - family-names: Pinho
+    given-names: Ricardo
+    orcid: "https://orcid.org/0009-0006-2744-2599"
+license: CC-BY-4.0
+doi: "10.5281/zenodo.25159253"
+date-released: 2026-12-13
+repository-code: "https://github.com/rpinho/asteroid-area-to-mass-census-2026"
+keywords: [SETI, technosignatures, asteroids, non-gravitational acceleration, solar radiation pressure, Yarkovsky, dark comets, area-to-mass ratio, self-registration]

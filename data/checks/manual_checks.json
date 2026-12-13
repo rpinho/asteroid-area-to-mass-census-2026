@@ -1,0 +1,56 @@
+{
+ "2008 GO98": {
+  "activity": "Cometary activity observed; SBDB alternate designation 362P (periodic comet). Listed in SBDB as asteroid (457175).",
+  "identification": "",
+  "natural_explanation": "Outgassing of an active (quasi-Hilda) comet; A1 and A2 are comet non-gravitational terms, not radiation pressure.",
+  "sources": "JPL SBDB record alt-des 362P"
+ },
+ "2003 RM": {
+  "activity": "No coma detected; published dark comet (outer population).",
+  "identification": "",
+  "natural_explanation": "Undetected outgassing (dark comet): Farnocchia et al. 2023 PSJ 4 29 argue activity is the most likely cause; A2 far above Yarkovsky.",
+  "sources": "Farnocchia et al. 2023; Seligman et al. 2024 PNAS"
+ },
+ "2012 UR158": {
+  "activity": "No coma detected; published dark comet (outer population).",
+  "identification": "",
+  "natural_explanation": "Undetected outgassing (dark comet).",
+  "sources": "Seligman et al. 2024 PNAS 121 e2406424121"
+ },
+ "2016 TA56": {
+  "activity": "",
+  "identification": "",
+  "natural_explanation": "Comet-like orbit (Tisserand parameter w.r.t. Jupiter 2.69 < 3; a 2.69 au, e 0.78, i 32 deg, q 0.59 au) like the outer dark comets: weak undetected outgassing of a dormant Jupiter-family-like object is the leading natural explanation. Secondary: the A2 lever arm rests on a one-night 2007 precovery (12 MPC obs, sites 568/T14) and 11 sparse observations in 2020-2026; JPL uses 94 of 102 MPC observations (the MPC file has 125 lines, 23 of them NEOWISE satellite-position lines), so a few mismeasured or mislinked points could drive A2.",
+  "sources": "Web search 2026-12-13 found no activity report or publication for this designation; not in Seligman et al. 2023/2024 or Farnocchia et al. 2023; MPC get-obs response cached in data/raw/mpc/"
+ },
+ "2013 BA74": {
+  "activity": "No coma detected; published dark comet (inner population).",
+  "identification": "",
+  "natural_explanation": "A1 is not significant (A1/sigma = 0.13); nominal density meaningless. Dark comet.",
+  "sources": "Seligman et al. 2024 PNAS"
+ },
+ "2016 GW221": {
+  "activity": "No coma detected; published dark comet (inner population).",
+  "identification": "",
+  "natural_explanation": "A1 is not significant (A1/sigma = 0.53). Dark comet.",
+  "sources": "Seligman et al. 2024 PNAS"
+ },
+ "2016 NJ33": {
+  "activity": "No coma detected; published dark comet (inner population).",
+  "identification": "",
+  "natural_explanation": "Undetected outgassing (dark comet). Frozen orbit match to the EMM Hope spacecraft is a chance match: Hope launched 2020-07-19, after 2016 NJ33 was first observed (2016-05-28).",
+  "sources": "Seligman et al. 2023 PSJ 4 35"
+ },
+ "A/2017 U1": {
+  "activity": "",
+  "identification": "",
+  "natural_explanation": "No coma or dust detected (deep imaging; Spitzer CO/CO2 non-detection, Trilling et al. 2018), so no activity is reported in the sense of this screen. Interstellar object 1I/'Oumuamua, not a catalogue asteroid in the usual sense. Leading natural explanation: outgassing of a volatile that leaves no visible coma, e.g. radiolytically produced H2 (Bergner & Seligman 2023 Nature 615 610). Radiation pressure on a thin sheet (Bialy & Loeb 2018 ApJL 868 L1) was proposed and is not adopted by the orbit fitters. Arc 80 days, one apparition. Micheli et al. 2018 fit the acceleration as outgassing.",
+  "sources": "Micheli et al. 2018 Nature 559 223; Trilling et al. 2018 AJ 156 261; Bialy & Loeb 2018; Bergner & Seligman 2023"
+ },
+ "2020 GE": {
+  "activity": "",
+  "identification": "",
+  "natural_explanation": "Nominal flag only: rho(p=0.5) = 0.44 g/cm3 at the point A1, 0.56 g/cm3 at A1 - 3 sigma; A/m = 7.8e-4 m2/kg is close to the natural minimoon 2020 CD3 (6.9e-4; Fedorets et al. 2020) and an order of magnitude below the artificial controls (0.008-0.045). An albedo near 0.5 or above, a porous rubble body, or an H error of ~0.2 mag reconciles it. Former NEA Scout target. Frozen orbit match to the Vulcan Cert-2 Centaur is a chance match: launched 2024, after 2020 GE was first observed (2020-03-29). Amended best match: Horizons record '2023 NM (debris)' (D_SH 0.047, launch unknown): a chance similarity in the crowded Earth-like orbit region (a 0.956 vs 0.987 au; both orbits well determined; 2020 GE observed through 2024-11), not the same object.",
+  "sources": "Web search 2026-12-13: no activity report or artificial identification found"
+ }
+}

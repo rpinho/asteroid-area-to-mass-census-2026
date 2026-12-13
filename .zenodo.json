@@ -1,0 +1,37 @@
+{
+ "title": "Area-to-mass census of JPL SBDB asteroids with fitted non-gravitational terms (SETI Commons sol-sbdb-nongrav-area-to-mass-census)",
+ "upload_type": "dataset",
+ "creators": [
+  {
+   "name": "Pinho, Ricardo",
+   "orcid": "0009-0006-2744-2599"
+  }
+ ],
+ "description": "A self-registered screen (method frozen in git the same day, before the numbers were computed; post-outcome amendments disclosed) of every JPL Small-Body Database asteroid with an estimated non-gravitational A1 (23) or A2 (637) parameter on 2026-12-13 (642 objects). Each A1 is converted to an area-to-mass ratio under a stated solar radiation-pressure model and to a bulk density at geometric albedos 0.03, 0.15 and 0.5; each A2 is compared with a full-efficiency Yarkovsky ceiling for a 1 g/cm3 body. Nine objects are flagged. After checks for reported activity, fit quality and orbit coincidence with known spacecraft (JPL Horizons, Project Pluto): one active comet (362P), five published dark comets (two only nominally), one nominal near-threshold flag (2020 GE), and two objects not explained by the stated checks, 1I/'Oumuamua and 2016 TA56, both with a stated leading natural explanation (outgassing without visible coma); the 2016 TA56 flag rests partly on one night of 2007 data and has not been verified by a refit. After impossible matches are removed, one flagged object (2020 GE) keeps an orbit match to a debris record, rejected by hand because their area-to-mass ratios differ 15-fold; no identification with known hardware results. Eight distinct artificial objects (ten published A/M fits) fall in the flagged region; densities for 2009 BD and 2011 MD are consistent with published radiation-pressure values within wide uncertainties. This answers SETI Commons problem sol-sbdb-nongrav-area-to-mass-census (https://seticommons.org/problems/sol-sbdb-nongrav-area-to-mass-census). Data: JPL SBDB and Horizons APIs, Minor Planet Center, and Bill Gray's Project Pluto pseudo-MPECs. AI agents (Claude) did the analysis at the author's direction; a separate AI model refereed it in a clean room. No human expert has reviewed it, and it is not peer-reviewed.",
+ "access_right": "open",
+ "license": "cc-by-4.0",
+ "keywords": [
+  "SETI",
+  "technosignatures",
+  "asteroids",
+  "non-gravitational acceleration",
+  "solar radiation pressure",
+  "Yarkovsky",
+  "dark comets",
+  "area-to-mass ratio",
+  "self-registration"
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "https://seticommons.org/problems/sol-sbdb-nongrav-area-to-mass-census",
+   "relation": "isSupplementTo",
+   "resource_type": "other"
+  },
+  {
+   "identifier": "https://github.com/rpinho/asteroid-area-to-mass-census-2026",
+   "relation": "isSupplementedBy",
+   "resource_type": "software"
+  }
+ ],
+ "notes": "Self-registration: FREEZE.md (commit times in GIT_HISTORY_WORKING_REPO.txt). Post-outcome amendments: AMENDMENTS.md. Referee reports: referee/."
+}

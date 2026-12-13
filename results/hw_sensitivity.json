@@ -1,0 +1,66 @@
+{
+ "same_object": [
+  {
+   "object": "1966-084B = 2020 SO (Centaur)",
+   "horizons_epoch_jd": 2459580.5,
+   "D_SH_min": 0.06529019423832495,
+   "n_pluto_sets": 1,
+   "history": "passive"
+  },
+  {
+   "object": "SpaceX Roadster",
+   "horizons_epoch_jd": 2461041.5,
+   "D_SH_min": 0.0002516773139531604,
+   "n_pluto_sets": 1,
+   "history": "passive"
+  },
+  {
+   "object": "MSL Centaur stage",
+   "horizons_epoch_jd": 2455986.5,
+   "D_SH_min": 0.006712198467375144,
+   "n_pluto_sets": 1,
+   "history": "passive"
+  },
+  {
+   "object": "Kepler",
+   "horizons_epoch_jd": 2461041.5,
+   "D_SH_min": 0.023626180965072636,
+   "n_pluto_sets": 1,
+   "history": "few manoeuvres"
+  },
+  {
+   "object": "STEREO-B",
+   "horizons_epoch_jd": 2460608.5,
+   "D_SH_min": 0.012179708794921565,
+   "n_pluto_sets": 1,
+   "history": "manoeuvred"
+  },
+  {
+   "object": "Tianwen-1 (cruise)",
+   "horizons_epoch_jd": 2459255.0,
+   "D_SH_min": 0.01701946524781169,
+   "n_pluto_sets": 1,
+   "history": "manoeuvred"
+  },
+  {
+   "object": "BepiColombo",
+   "horizons_epoch_jd": 2461041.5,
+   "D_SH_min": 0.3563006918245943,
+   "n_pluto_sets": 1,
+   "history": "manoeuvres and flybys"
+  },
+  {
+   "object": "Solar Orbiter",
+   "horizons_epoch_jd": 2461041.5,
+   "D_SH_min": 0.5529893526958872,
+   "n_pluto_sets": 1,
+   "history": "manoeuvres and flybys"
+  }
+ ],
+ "background": {
+  "n_objects": 642,
+  "n_best_DSH_below_0.10": 51,
+  "fraction": 0.0794392523364486,
+  "note": "no Earth-bound filter; chance coincidences in orbital-element space"
+ }
+}

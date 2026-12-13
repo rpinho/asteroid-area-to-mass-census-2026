@@ -1,0 +1,59 @@
+{
+ "named": {
+  "99942 Apophis (2004 MN4)": {
+   "A2": -2.90177e-14,
+   "A2_over_max": 0.0244036,
+   "F_A2": false
+  },
+  "101955 Bennu (published A2, substitution)": {
+   "A2": -4.549e-14,
+   "H": 20.21,
+   "A2_max": 1.9916325066661963e-12,
+   "A2_over_max": 0.022840559113059437,
+   "F_A2": false
+  }
+ },
+ "injection": {
+  "0.5": {
+   "recovered": 0,
+   "of": 637,
+   "fraction": 0.0
+  },
+  "1.0": {
+   "recovered": 0,
+   "of": 637,
+   "fraction": 0.0
+  },
+  "1.5": {
+   "recovered": 633,
+   "of": 637,
+   "fraction": 0.9937205651491365
+  },
+  "2.0": {
+   "recovered": 634,
+   "of": 637,
+   "fraction": 0.9952904238618524
+  },
+  "5.0": {
+   "recovered": 635,
+   "of": 637,
+   "fraction": 0.9968602825745683
+  },
+  "10.0": {
+   "recovered": 635,
+   "of": 637,
+   "fraction": 0.9968602825745683
+  }
+ },
+ "detect_threshold_k": {
+  "min": 1.0003225330183614,
+  "median": 1.0104397033953427,
+  "p90": 1.0258401722678152,
+  "max": 15567.506226602492
+ },
+ "bennu_jpl_model": [
+  "AMRAT",
+  "RHO"
+ ],
+ "pass": true
+}

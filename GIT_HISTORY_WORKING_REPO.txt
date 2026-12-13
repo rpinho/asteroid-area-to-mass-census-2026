@@ -1,0 +1,17 @@
+b2afdbe 2026-12-13 10:58:13 -0500 DOI badge and citation DOI
+0ed7b1f 2026-12-13 10:55:23 -0500 Update git history file
+e6ae294 2026-12-13 10:55:23 -0500 A8: ship extracted Project Pluto elements, not the pages; regression test
+dc33729 2026-12-13 10:50:49 -0500 Final git history file and STATUS
+210c8f1 2026-12-13 10:47:08 -0500 Address referee r3: counts (102 MPC obs, 264\/37 hardware sets, 8 distinct controls), TA56 unverified, C3 note
+055aa79 2026-12-13 10:40:20 -0500 Address referee r2: A7 errata/scope, self-registered wording, metadata, export-ignore
+8fbbf70 2026-12-13 10:35:48 -0500 README verdict line
+cf077f0 2026-12-13 10:35:41 -0500 README (ricardo-voice, cuts file) and LAUNCH_FACTS
+71a53af 2026-12-13 10:35:09 -0500 Response to referee r1
+c6a9f81 2026-12-13 10:34:53 -0500 Address referee r1: g(r) Marsden default (A5), hardware sensitivity and C3 relabel (A6), REPORT revisions, data credits
+621bc69 2026-12-13 10:27:57 -0500 Trim Horizons MB cache to spacecraft lines (egress hygiene); LICENSE, CITATION.cff, .zenodo.json
+66f6b25 2026-12-13 10:22:44 -0500 2020 GE check note; STATUS
+05cd126 2026-12-13 10:22:06 -0500 REPORT.md, tables, notebook
+d0beb0b 2026-12-13 10:18:47 -0500 Census, hardware check, C3, amendments A1-A4, regression tests
+2f5fbcf 2026-12-13 09:59:19 -0500 Controls C1 (natural SRP densities) and C2 (artificial objects) pass; fetch/hardware code
+1d0a34b 2026-12-13 09:55:21 -0500 Pre-registration FREEZE.md (before any density/Yarkovsky computation on real sample)
+0fd52d8 2026-12-13 09:40:26 -0500 Add SETI Commons problem spec

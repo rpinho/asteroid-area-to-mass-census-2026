@@ -1,0 +1,212 @@
+{
+ "query_counts": {
+  "Q1_A1": 23,
+  "Q2_A2": 637,
+  "Q3_any": 642,
+  "union": 642
+ },
+ "query_fetched_utc": {
+  "Q1": "2026-12-13T14:55:42Z",
+  "Q2": "2026-12-13T14:55:43Z"
+ },
+ "query_urls": {
+  "Q1": "https://ssd-api.jpl.nasa.gov/sbdb_query.api?fields=spkid%2Cfull_name%2Cpdes%2Cname%2Cprefix%2Ckind%2Cneo%2Cpha%2Cclass%2CH%2Cdiameter%2Calbedo%2Ce%2Ca%2Cq%2Ci%2Com%2Cw%2Cepoch%2CA1%2CA1_sigma%2CA2%2CA2_sigma%2CA3%2CA3_sigma%2CDT%2CDT_sigma%2Cdata_arc%2Cn_obs_used%2Cn_del_obs_used%2Cn_dop_obs_used%2Cfirst_obs%2Clast_obs%2Ccondition_code%2Crms%2Ctwo_body%2Csource%2Cproducer%2Csoln_date&sb-kind=a&sb-cdata=%7B%22AND%22%3A%5B%22A1%7CDF%22%5D%7D",
+  "Q2": "https://ssd-api.jpl.nasa.gov/sbdb_query.api?fields=spkid%2Cfull_name%2Cpdes%2Cname%2Cprefix%2Ckind%2Cneo%2Cpha%2Cclass%2CH%2Cdiameter%2Calbedo%2Ce%2Ca%2Cq%2Ci%2Com%2Cw%2Cepoch%2CA1%2CA1_sigma%2CA2%2CA2_sigma%2CA3%2CA3_sigma%2CDT%2CDT_sigma%2Cdata_arc%2Cn_obs_used%2Cn_del_obs_used%2Cn_dop_obs_used%2Cfirst_obs%2Clast_obs%2Ccondition_code%2Crms%2Ctwo_body%2Csource%2Cproducer%2Csoln_date&sb-kind=a&sb-cdata=%7B%22AND%22%3A%5B%22A2%7CDF%22%5D%7D"
+ },
+ "n_A1_est": 23,
+ "n_A1_positive": 20,
+ "n_A2_est": 637,
+ "n_A2_only": 619,
+ "n_F_A1": 6,
+ "n_F_A1_3sig": 3,
+ "n_F_A2": 4,
+ "n_F_A2_nominal": 5,
+ "n_flag_any": 9,
+ "ladder_counts": {
+  "L0": 633,
+  "L1": 3,
+  "L2a": 1,
+  "L2b": 3,
+  "L3": 2
+ },
+ "ladder_counts_amended": {
+  "L0": 633,
+  "L1": 3,
+  "L2a": 0,
+  "L2b": 4,
+  "L3": 2
+ },
+ "query_api_crosscheck_mismatches": [],
+ "g_1au_not_1": [],
+ "g_law_counts": {
+  "r^-2": 633,
+  "Marsden": 8,
+  "other": 1
+ },
+ "non_r2_g": [
+  [
+   "1989 AC",
+   "Marsden",
+   "absent->JPL default Marsden law"
+  ],
+  [
+   "2001 ME1",
+   "Marsden",
+   "absent->JPL default Marsden law"
+  ],
+  [
+   "1998 FR11",
+   "Marsden",
+   "absent->JPL default Marsden law"
+  ],
+  [
+   "2005 UY6",
+   "Marsden",
+   "absent->JPL default Marsden law"
+  ],
+  [
+   "2008 GO98",
+   "Marsden",
+   "absent->JPL default Marsden law"
+  ],
+  [
+   "2003 RM",
+   "Marsden",
+   "absent->JPL default Marsden law"
+  ],
+  [
+   "2016 TA56",
+   "Marsden",
+   "absent->JPL default Marsden law"
+  ],
+  [
+   "2012 UR158",
+   "Marsden",
+   "absent->JPL default Marsden law"
+  ],
+  [
+   "A/2017 U1",
+   "other",
+   "record"
+  ]
+ ],
+ "flagged": [
+  {
+   "designation": "2008 GO98",
+   "F_A1": true,
+   "F_A1_3sig": true,
+   "F_A2": true,
+   "F_A2_nominal": true,
+   "ladder": "L2b",
+   "ladder_amended": "L2b",
+   "hw_best_DSH": 0.5922627943718682,
+   "hw_best_name": "Dawn (spacecraft)",
+   "hw_best_DSH_amended": 0.894760770517162,
+   "hw_best_name_amended": "Galileo (spacecraft)"
+  },
+  {
+   "designation": "2003 RM",
+   "F_A1": false,
+   "F_A1_3sig": false,
+   "F_A2": true,
+   "F_A2_nominal": true,
+   "ladder": "L2b",
+   "ladder_amended": "L2b",
+   "hw_best_DSH": 0.28370854179235827,
+   "hw_best_name": "2015 PDC (simulation)",
+   "hw_best_DSH_amended": 0.41010609222116196,
+   "hw_best_name_amended": "Cassini"
+  },
+  {
+   "designation": "2016 TA56",
+   "F_A1": false,
+   "F_A1_3sig": false,
+   "F_A2": true,
+   "F_A2_nominal": true,
+   "ladder": "L3",
+   "ladder_amended": "L3",
+   "hw_best_DSH": 0.7296440246518622,
+   "hw_best_name": "Tiangong-1 (spacecraft)",
+   "hw_best_DSH_amended": 0.7419210791252685,
+   "hw_best_name_amended": "GRACE-1 (spacecraft)"
+  },
+  {
+   "designation": "2012 UR158",
+   "F_A1": false,
+   "F_A1_3sig": false,
+   "F_A2": true,
+   "F_A2_nominal": true,
+   "ladder": "L2b",
+   "ladder_amended": "L2b",
+   "hw_best_DSH": 0.43056721984921215,
+   "hw_best_name": "Parker Solar Probe (spacecraft)",
+   "hw_best_DSH_amended": 0.5188455111386243,
+   "hw_best_name_amended": "2009-071C"
+  },
+  {
+   "designation": "2013 BA74",
+   "F_A1": true,
+   "F_A1_3sig": false,
+   "F_A2": false,
+   "F_A2_nominal": false,
+   "ladder": "L1",
+   "ladder_amended": "L1",
+   "hw_best_DSH": 0.09319423978654692,
+   "hw_best_name": "Mir (spacecraft)",
+   "hw_best_DSH_amended": 0.17013338367394965,
+   "hw_best_name_amended": "NExT"
+  },
+  {
+   "designation": "2016 GW221",
+   "F_A1": true,
+   "F_A1_3sig": false,
+   "F_A2": false,
+   "F_A2_nominal": false,
+   "ladder": "L1",
+   "ladder_amended": "L1",
+   "hw_best_DSH": 0.059257201758987646,
+   "hw_best_name": "2020 GL2 = BepiColombo",
+   "hw_best_DSH_amended": 0.14856390899860594,
+   "hw_best_name_amended": "Vela-2A (spacecraft)"
+  },
+  {
+   "designation": "2016 NJ33",
+   "F_A1": true,
+   "F_A1_3sig": true,
+   "F_A2": false,
+   "F_A2_nominal": false,
+   "ladder": "L2a",
+   "ladder_amended": "L2b",
+   "hw_best_DSH": 0.08971666434089969,
+   "hw_best_name": "2020-047A = NORAD 45918 = EMM (Hope) spacecraft",
+   "hw_best_DSH_amended": 0.10683807697103523,
+   "hw_best_name_amended": "MRO Centaur Stage (spacecraft)"
+  },
+  {
+   "designation": "A/2017 U1",
+   "F_A1": true,
+   "F_A1_3sig": true,
+   "F_A2": false,
+   "F_A2_nominal": true,
+   "ladder": "L3",
+   "ladder_amended": "L3",
+   "hw_best_DSH": 0.9377489111609888,
+   "hw_best_name": "c2019 PDC (simulation)",
+   "hw_best_DSH_amended": 1.5087042591482553,
+   "hw_best_name_amended": "Galileo Probe (spacecraft)"
+  },
+  {
+   "designation": "2020 GE",
+   "F_A1": true,
+   "F_A1_3sig": false,
+   "F_A2": false,
+   "F_A2_nominal": false,
+   "ladder": "L1",
+   "ladder_amended": "L1",
+   "hw_best_DSH": 0.03608429109300459,
+   "hw_best_name": "Cert-2 Centaur RB Booster",
+   "hw_best_DSH_amended": 0.046523094759975514,
+   "hw_best_name_amended": "2023 NM (debris)"
+  }
+ ]
+}

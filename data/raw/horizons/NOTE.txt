@@ -1,0 +1,2 @@
+MB.json is the Horizons major-body list (COMMAND=MB), trimmed to its spacecraft lines (negative IDs), which is all src/hardware.py reads.
+el_*.json: osculating elements; geo_*.json: geocentric vectors for match candidates; objdata_*.json: object records of man-made entries.
